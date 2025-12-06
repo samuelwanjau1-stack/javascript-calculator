@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>JavaScript Calculator</h1>
+
+    <div class="calculator">
+
+        <input id="num1" type="number" placeholder="Enter first number">
+        <input id="num2" type="number" placeholder="Enter second number">
+
+        <div class="buttons">
+            <button onclick="handleAdd()">+</button>
+            <button onclick="handleSubtract()">-</button>
+            <button onclick="handleMultiply()">*</button>
+            <button onclick="handleDivide()">/</button>
+        </div>
+
+        <h3>Result:</h3>
+        <p id="resultDisplay">---</p>
+
+        <button onclick="showHistoryOnPage()">Show History</button>
+
+        <h3>History:</h3>
+        <div id="historyDisplay"></div>
+
+    </div>
+
+    <script src="calculator.js"></script>
+</body>
+</html>
